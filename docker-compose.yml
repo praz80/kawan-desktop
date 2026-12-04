@@ -1,0 +1,10 @@
+# Local testing for Kawan Desktop.
+#   docker compose up --build
+# then open http://localhost:8080
+services:
+  web:
+    build: .
+    image: kawan-desktop:local
+    ports:
+      - "8080:80"
+    restart: unless-stopped

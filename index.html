@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kawan Desktop — Teman Aman Para Pionir Pi</title>
+<meta name="description" content="Pendamping keamanan Pi berbahasa Indonesia yang berjalan lokal dan offline di komputer Anda sendiri.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">🛡️ Kawan Desktop</div>
+    <nav class="nav">
+      <a href="#beranda">Beranda</a>
+      <a href="#perisai">Perisai Penipuan</a>
+      <a href="#checklist">Checklist Wallet</a>
+      <a href="#direktori">Link Resmi</a>
+      <a href="#panduan">Panduan Dasar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ BERANDA ============ -->
+  <section id="beranda" class="hero">
+    <h1>Teman aman para Pionir, langsung dari komputer Anda sendiri.</h1>
+    <p class="lead">
+      Kawan Desktop adalah pendamping kecil berbahasa Indonesia untuk pengguna Pi Network.
+      Isinya panduan anti-penipuan, checklist keamanan wallet, direktori link resmi, dan
+      penjelasan dasar Pi dengan bahasa sehari-hari.
+    </p>
+    <div class="badges">
+      <span class="badge">🔒 100% lokal</span>
+      <span class="badge">📴 Bisa offline total</span>
+      <span class="badge">🚫 Tanpa akun &amp; tanpa kunci API</span>
+      <span class="badge">👀 Tidak ada data yang dikirim ke mana pun</span>
+    </div>
+    <p>
+      Aplikasi ini berjalan sepenuhnya di komputer Anda. Tidak ada pendaftaran, tidak ada
+      pelacakan, dan tidak ada satu pun data yang keluar dari perangkat Anda. Anggap saja
+      seperti buku saku yang selalu bisa dibuka sebelum Anda mengambil keputusan soal Pi Anda.
+    </p>
+  </section>
+
+  <!-- ============ PERISAI PENIPUAN ============ -->
+  <section id="perisai">
+    <h2>🛡️ Perisai Penipuan</h2>
+    <p>
+      Modus penipuan di dunia Pi itu-itu saja, hanya ganti baju. Kenali lima pola paling
+      sering beredar berikut ini, lengkap dengan tanda bahayanya.
+    </p>
+
+    <div class="golden">
+      <strong>ATURAN EMAS:</strong> Pi Core Team <u>tidak pernah</u> meminta passphrase
+      (24 kata rahasia) Anda — lewat chat, email, formulir, atau situs apa pun.
+      Passphrase hanya boleh diketik di <strong>Pi Wallet resmi di dalam Pi Browser</strong>.
+      Di luar itu, semuanya penipuan. Titik.
+    </div>
+
+    <article class="card danger">
+      <h3>1. Halaman login wallet palsu (phishing)</h3>
+      <p>
+        Anda diarahkan ke situs yang tampilannya mirip Pi Wallet, lalu diminta memasukkan
+        24 kata passphrase "untuk verifikasi". Begitu kata-kata itu terkirim, isi wallet
+        Anda dikuras dalam hitungan menit.
+      </p>
+      <p class="signs"><strong>Tanda bahaya:</strong> alamat situs bukan jalur resmi Pi Browser ·
+        diminta mengetik passphrase di halaman web biasa · ada rasa buru-buru ("segera, atau akun diblokir").</p>
+    </article>
+
+    <article class="card danger">
+      <h3>2. Tawaran KYC palsu</h3>
+      <p>
+        Muncul iklan atau pesan "KYC dipercepat, dijamin lolos, bayar sekian Pi". KYC resmi
+        hanya lewat aplikasi Pi, gratis dari sisi proses resminya, dan tidak pernah dipungut
+        lewat perantara di grup chat.
+      </p>
+      <p class="signs"><strong>Tanda bahaya:</strong> diminta transfer Pi duluan · prosesnya di luar aplikasi Pi ·
+        janji "pasti lolos" · diminta foto dokumen dikirim ke chat pribadi.</p>
+    </article>
+
+    <article class="card danger">
+      <h3>3. Jasa "buka kunci Pi" / unlock berbayar</h3>
+      <p>
+        Ada pihak mengaku bisa membuka Pi yang masih terkunci, mempercepat migrasi, atau
+        menggandakan saldo. Tidak ada satu pun cara resmi untuk itu — jadwal kunci dan
+        migrasi diatur sistem Pi, bukan orang per orang.
+      </p>
+      <p class="signs"><strong>Tanda bahaya:</strong> minta passphrase atau akses wallet · minta biaya di muka ·
+        testimoni tangkapan layar yang tidak bisa diverifikasi.</p>
+    </article>
+
+    <article class="card danger">
+      <h3>4. Pembeli palsu di marketplace</h3>
+      <p>
+        Pembeli mengirim tangkapan layar "bukti transfer" lalu mendesak Anda mengirim barang.
+        Gambar seperti itu bisa dibuat dalam semenit. Pi baru benar-benar berpindah kalau
+        transaksinya terlihat di riwayat wallet Anda sendiri.
+      </p>
+      <p class="signs"><strong>Tanda bahaya:</strong> hanya mengandalkan screenshot · mendesak kirim barang cepat ·
+        menolak transaksi kecil dulu sebagai percobaan · saldo di wallet Anda tidak bertambah.</p>
+    </article>
+
+    <article class="card danger">
+      <h3>5. "Admin" gadungan di grup chat</h3>
+      <p>
+        Akun dengan foto dan nama mirip admin atau moderator tiba-tiba menyapa duluan,
+        menawarkan bantuan, lalu mengarahkan ke tautan atau meminta data. Admin dan
+        moderator resmi tidak mengurus masalah akun lewat pesan pribadi seperti itu.
+      </p>
+      <p class="signs"><strong>Tanda bahaya:</strong> mereka yang menyapa duluan · nama akun mirip tapi beda satu huruf ·
+        diarahkan keluar dari kanal resmi · diminta passphrase, kode, atau "biaya admin".</p>
+    </article>
+  </section>
+
+  <!-- ============ CHECKLIST ============ -->
+  <section id="checklist">
+    <h2>✅ Checklist Keamanan Wallet</h2>
+    <p>
+      Centang satu per satu. Kemajuan Anda tersimpan hanya di perangkat ini — tidak ada
+      yang diunggah ke mana pun.
+    </p>
+
+    <div class="progress-wrap">
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <span id="progressText">0 dari 7 selesai</span>
+    </div>
+
+    <ul class="checklist" id="checklistList">
+      <li><label><input type="checkbox" data-key="offline"> Passphrase saya simpan <strong>offline</strong> — ditulis di kertas/buku, disimpan di tempat aman di rumah.</label></li>
+      <li><label><input type="checkbox" data-key="nofoto"> Passphrase saya <strong>tidak pernah</strong> saya foto, screenshot, atau simpan di galeri dan chat.</label></li>
+      <li><label><input type="checkbox" data-key="browser"> Saya hanya mengetik passphrase di <strong>Pi Wallet resmi dalam Pi Browser</strong>, tidak di situs atau aplikasi lain.</label></li>
+      <li><label><input type="checkbox" data-key="test"> Sebelum transaksi besar, saya selalu kirim <strong>jumlah kecil dulu</strong> sebagai percobaan.</label></li>
+      <li><label><input type="checkbox" data-key="alamat"> Saya memeriksa alamat wallet tujuan <strong>karakter demi karakter</strong> sebelum mengirim.</label></li>
+      <li><label><input type="checkbox" data-key="kunci"> Ponsel saya terkunci dengan PIN/pola/sidik jari yang hanya saya yang tahu.</label></li>
+      <li><label><input type="checkbox" data-key="clipboard"> Saya waspada <strong>clipboard-swap</strong>: setelah copy alamat, saya tempel dan cocokkan lagi — malware bisa mengganti alamat yang tersalin.</label></li>
+    </ul>
+    <p id="checklistDone" class="done-note" hidden>🎉 Lengkap! Kebiasaan seperti inilah yang membuat wallet tetap aman.</p>
+    <button id="resetChecklist" class="reset-btn" type="button">↺ Mulai ulang checklist</button>
+  </section>
+
+  <!-- ============ DIREKTORI ============ -->
+  <section id="direktori">
+    <h2>🔗 Direktori Link Resmi</h2>
+    <p>
+      Simpan halaman ini. Kalau suatu hari Anda menerima tautan "Pi" dari mana pun,
+      bandingkan dengan daftar di bawah sebelum mengeklik.
+    </p>
+
+    <div class="golden warn">
+      <strong>INGAT:</strong> domain mirip-miripan adalah jalan phishing nomor satu.
+      Satu huruf beda — misalnya menambahkan kata "support", "claim", atau huruf ekstra —
+      bisa berarti situs palsu yang menunggu passphrase Anda.
+    </div>
+
+    <ul class="links">
+      <li>
+        <a href="https://minepi.com" rel="noopener">minepi.com</a>
+        <span>Situs resmi Pi Network. Semua pengumuman besar bermula dari sini dan aplikasi Pi.</span>
+      </li>
+      <li>
+        <span class="linklike">Aplikasi Pi &amp; Pi Browser</span>
+        <span>Unduh hanya dari Google Play Store / Apple App Store, penerbit <strong>SocialChain Inc.</strong> Pi Browser adalah satu-satunya tempat membuka Pi Wallet.</span>
+      </li>
+      <li>
+        <a href="https://minepi.com/support" rel="noopener">minepi.com/support</a>
+        <span>Pusat bantuan resmi. Akses juga bisa lewat menu di aplikasi Pi — jangan lewat tautan dari chat orang asing.</span>
+      </li>
+      <li>
+        <span class="linklike">X (Twitter) @PiCoreTeam</span>
+        <span>Akun resmi Pi Core Team. Akun lain yang mirip namanya bukan saluran resmi.</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ PANDUAN ============ -->
+  <section id="panduan">
+    <h2>📖 Panduan Dasar Pi</h2>
+    <p>Penjelasan singkat dengan bahasa sehari-hari. Cukup untuk bekal harian seorang Pionir.</p>
+
+    <article class="card">
+      <h3>Sesi mining (menambang)</h3>
+      <p>
+        Mining di Pi bukan menguras baterai seperti menambang kripto lama. Anda cukup membuka
+        aplikasi Pi dan menekan tombol petir sekali sehari untuk memulai sesi 24 jam.
+        Lewat dari 24 jam, sesi berhenti dan perlu ditekan lagi. Kecepatan tambang bisa
+        bertambah lewat lingkaran keamanan dan tim referral yang aktif — bukan lewat membayar.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>KYC — verifikasi identitas</h3>
+      <p>
+        KYC adalah proses membuktikan bahwa Anda manusia asli dengan dokumen identitas resmi.
+        Tanpa KYC yang lolos, Pi hasil tambang tidak bisa dipindahkan ke Mainnet. Prosesnya
+        dilakukan di aplikasi Pi (lewat Pi Browser), mengikuti instruksi resmi di dalamnya —
+        bukan lewat jasa orang lain.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Mainnet Checklist</h3>
+      <p>
+        Ini daftar langkah di aplikasi Pi sebelum saldo Anda bermigrasi ke Mainnet: membuat
+        wallet, mengamankan passphrase, verifikasi nomor dan email, lolos KYC, menandatangani
+        pengakuan token, sampai migrasi selesai. Kerjakan berurutan dari aplikasi — setiap
+        langkah yang hijau berarti satu pintu sudah terbuka.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Wallet vs bursa (exchange)</h3>
+      <p>
+        Wallet itu seperti dompet di saku Anda sendiri: kuncinya (passphrase) Anda yang pegang,
+        isinya tanggung jawab Anda sepenuhnya — aman, tapi tidak ada tombol "lupa kata sandi".
+        Bursa itu seperti menitipkan uang di loket orang lain: praktis untuk jual-beli, tapi
+        Anda percaya pada pengelolanya. Banyak Pionir menyimpan simpanan utama di wallet
+        sendiri dan hanya memakai bursa saat perlu bertransaksi.
+      </p>
+    </article>
+  </section>
+
+  <footer>
+    <p>Kawan Desktop — berjalan lokal di komputer Anda. Bukan aplikasi resmi Pi Core Team;
+      ini pendamping komunitas untuk membantu Pionir tetap aman.</p>
+  </footer>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

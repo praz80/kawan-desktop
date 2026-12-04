@@ -1,0 +1,8 @@
+title: Kawan Desktop
+eyebrow: SoloHost App
+description: Pendamping keamanan Pi berbahasa Indonesia yang berjalan lokal dan offline — tanpa akun, tanpa API key, tanpa data yang dikirim ke mana pun.
+footer_hint: Aplikasi statis offline. Tidak ada pengaturan yang perlu diisi saat instalasi.
+output_file: .env
+after_save: >
+  Tersimpan. Kawan Desktop akan berjalan offline di Pi Desktop Anda.
+fields: []
